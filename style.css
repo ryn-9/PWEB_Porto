@@ -1,0 +1,374 @@
+#foto{
+    width: 350px;
+    height: auto;
+    transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+#foto:hover{
+    transform: scale(1.3);
+    filter: drop-shadow(0 0 25px #7F5AF0);
+}
+
+#sosmet img{
+    width: 30px;
+    transition: filter 0.5s ease, transform 0.3s ease;
+}
+
+#sosmet img:hover{
+    transform: scale(1.3);
+    filter: drop-shadow(0 0 10px #7F5AF0);
+}
+
+#sosmet_foot img{
+    width: 50px;
+    transition: filter 0.5s ease, transform 0.3s ease;
+}
+
+#sosmet_foot img:hover{
+    transform: scale(1.3);
+    filter: drop-shadow(0 0 10px #7F5AF0);
+}
+
+.tools {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.tool{
+    transition: filter 1s ease,transform 0.7s ease;
+}
+
+.tool:hover{
+    transform: scale(1.3);
+    filter: drop-shadow(0 0 10px #7F5AF0);
+}
+
+.tool img{
+    width: 100px;
+}
+
+.tool figure{
+    text-align: center;
+}
+
+figure{
+    font-weight: 600;
+}
+
+#projects{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* #projects h3{
+    font-size: larger;
+    font-weight: 900;
+} */
+
+.project{
+    transition: filter 0.5s ease, transform 0.7s ease;
+}
+
+.project:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 25px #7F5AF0);
+}
+
+#projects h3 {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: larger;
+    font-weight: 900;
+    /* display: inline-block;
+    color: #1E2128;
+    background-color: #ffffff;
+    text-align: center;
+    justify-content: center;
+    padding: 5px 25px;
+    border-radius: 50px;    
+    flex: 0 0 auto;
+    width: auto; */
+}
+
+.dg{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+/* .dg img{
+    transition: filter 0.5s ease, transform 1s ease;
+}
+
+.dg img:hover{
+    filter: drop-shadow(0 0 25px #7F5AF0);
+    transform: scale(1.1);
+} */
+
+#projects figure{
+    text-align: center;
+}
+
+#sinmul img{
+    width: 350px;
+}
+
+#lanyard img{
+    width: 150px;
+}
+
+#idcard img{
+    width: 200px;
+}
+
+.motiongraphic{
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.motiongraphic iframe{
+    width: 320px;
+    height: auto;
+    margin-top: 40px;
+    aspect-ratio: 1 / 1;
+    border-radius: 20px;
+}
+
+.vids iframe{
+    transition: transform 0.7s ease, box-shadow 1s ease;
+}
+
+.vids iframe:hover{
+    box-shadow: 0 0 15px #7F5AF0, 0 0 30px #7F5AF0, 0 0 45px #7F5AF0;
+    transform: scale(1.1);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    position: sticky;
+    top: 0;
+    background-color: #292B32;
+    color: #ffffff;
+    z-index: 15;
+
+}
+
+header h1{
+    color: #7F5AF0;
+    font-weight: 900;
+}
+
+body {
+    margin: 0;
+    background-color: #1E2128;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.5em 1em;
+    transition: color 0.3s;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a:focus,
+nav a:active {
+    color: #7F5AF0;
+}
+
+
+#hero{
+    padding: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 80px;
+}
+
+#about{
+    text-align: center;
+    padding: 20px;
+}
+
+/* #about h2{
+    text-align: center;
+    color: #7F5AF0;
+    font-weight: 800;
+    font-size: 200%;
+} */
+
+html {
+    scroll-padding-top: 80px;
+    scroll-behavior: smooth;
+}
+
+#sosmet{
+    text-align: left;
+    font-weight: 600;
+}
+
+#sosmet_foot{
+    text-align: center;
+    font-weight: 600;
+    font-size: x-large;
+}
+
+#joget{
+    width: 150px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#joget2{
+    width: 90px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#joget3{
+    width: 150px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#socials{
+    margin: 0 10px;
+    padding-top: 10px;
+}
+
+#socials_foot{
+    margin: 0 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #7F5AF0;
+}
+
+#logos{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 0px;
+}
+
+#logos_foot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#sosmet a{
+    margin: 0 10px;
+}
+
+#sosmet_foot a{
+    margin: 0 10px;
+}
+
+/* #projects h2{
+    color: #7F5AF0;
+    font-weight: 800;
+} */
+
+.hai{
+    color: #7F5AF0;
+    font-weight: 100;
+    font-size: x-large;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+.nama{
+    margin-top: 0px;
+}
+
+#hero h2{
+    font-weight: 800;
+}
+
+#btn_cht{
+    display: inline-block;
+    background-color: #7F5AF0;
+    color: #1E2128;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.7s ease, background-color 0.7s ease, color 0.7s ease, filter 0.7s ease;
+}
+
+#btn_cht:hover{
+    transform: scale(1.09);
+    background-color: #ffffff;
+    color: #7F5AF0;
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px #ffffff);
+}
+
+footer{
+    text-align: center;
+    font-weight: 800;
+}
+
+#p2{
+    font-weight: 400;
+}
+
+.isi {
+    font-weight: 600;
+}
+
+.abot{
+    display: inline-block;
+    background-color: #7F5AF0;
+    color: #ffffff;
+    text-align: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 200%;
+    padding: 5px 25px;
+    border-radius: 50px;
+}
+
+.projek{
+    display: inline-block;
+    color: #ffffff;
+    background-color: #7F5AF0;
+    text-align: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 200%;
+    padding: 5px 25px;
+    border-radius: 50px;
+    margin-top: 50px;
+}
+/* 
+.sub_judul_about{
+    display: inline-block;
+    color: #1E2128;
+    background-color: #ffffff;
+    text-align: center;
+    justify-content: center;
+    padding: 5px 25px;
+    border-radius: 50px;
+    margin-top: 50px;
+} */
